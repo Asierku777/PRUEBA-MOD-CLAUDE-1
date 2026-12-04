@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="alterealidades"
+version="0.1.0"
+displayName="Gema Altera Realidades"
+description='''Una gema roja que concede poderes que alteran la realidad.'''
+
+[[dependencies.alterealidades]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.alterealidades]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
